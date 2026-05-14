@@ -1,0 +1,390 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Montserrat:wght@400;500;600;700&family=Noto+Serif+Display:wght@500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #d4d3c6;
+  color: #42382e;
+  font-family: 'Montserrat', Arial, sans-serif;
+}
+
+button {
+  font: inherit;
+}
+
+.app {
+  width: 100%;
+  max-width: 430px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: #f8f8f3;
+  padding: 18px 16px 88px;
+  border-left: 1px solid #aeaca6;
+  border-right: 1px solid #aeaca6;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.marca {
+  text-align: center;
+}
+
+.marca h1 {
+  margin: 0;
+  color: #42382e;
+  font-family: 'Cinzel Decorative', Georgia, serif;
+  font-size: 42px;
+  line-height: 1;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.marca p {
+  margin: 6px 0 0;
+  color: #68635d;
+  font-size: 13px;
+}
+
+.icono {
+  width: 46px;
+  height: 46px;
+  border: none;
+  background: transparent;
+  color: #42382e;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+.logoBoton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logoBoton img {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+  display: block;
+}
+
+section {
+  margin-bottom: 24px;
+}
+
+.tituloSeccion {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.tituloSeccion h2 {
+  margin: 0;
+  color: #42382e;
+  font-family: 'Cormorant Garamond';
+  font-size: 22px;
+  line-height: 1.15;
+}
+
+.tituloSeccion button {
+  border: none;
+  background: transparent;
+  color: #595c64;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.grillaLibros,
+.grillaPalabras {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #aeaca6;
+  border-radius: 12px;
+  background: #f8f8f3;
+}
+
+.numero {
+  position: absolute;
+  top: -1px;
+  left: -1px;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #42382e;
+  color: #f8f8f3;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 700;
+}
+
+.imagen {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  display: block;
+  border-bottom: 1px solid #d4d3c6;
+  background-color: #f8f8f3;
+}
+
+.cardContenido {
+  padding: 10px;
+}
+
+.card h3 {
+  margin: 0 0 4px;
+  color: #42382e;
+  font-family: 'Cormorant Garamond';
+  font-size: 15px;
+  line-height: 1.15;
+  text-align: center;
+}
+
+.card p {
+  margin: 0;
+  color: #68635d;
+  font-size: 11px;
+  line-height: 1.35;
+}
+
+.textoChico {
+  display: none;
+}
+
+.botonAccion {
+  width: 100%;
+  margin-top: 12px;
+  padding: 12px 14px;
+  border: 1px solid #aeaca6;
+  border-radius: 10px;
+  background:#595c64;
+  color: #d4d3c6;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.bio {
+  display: grid;
+  grid-template-columns: 112px 1fr;
+  gap: 14px;
+  padding: 14px;
+  border: 1px solid #aeaca6;
+  border-radius: 12px;
+  background: #f8f8f3;
+}
+
+.fotoAutor {
+  width: 100%;
+  height: 112px;
+  border-radius: 10px;
+  object-fit: cover;
+  display: block;
+  background: #d4d3c6;
+}
+
+.bio h3 {
+  margin: 0 0 6px;
+  color: #42382e;
+  font-family: 'Cormorant Garamond';
+  font-size: 20px;
+}
+
+.bio p {
+  margin: 0 0 6px;
+  color: #42382e;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  position: relative;
+  padding-top: 12px;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 20px;
+  left: 8%;
+  right: 8%;
+  height: 2px;
+  background: #68635d;
+}
+
+.momento {
+  position: relative;
+  text-align: center;
+}
+
+.momento span {
+  display: block;
+  width: 16px;
+  height: 16px;
+  margin: 0 auto 8px;
+  border-radius: 50%;
+  background: #595c64;
+}
+
+.momento strong {
+  display: block;
+  color: #42382e;
+  font-family: 'Cormorant Garamond';
+  font-size: 17px;
+}
+
+.momento p {
+  margin: 2px 0 0;
+  color: #42382e;
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.listaConsejos {
+  display: grid;
+  gap: 6px;
+}
+
+.consejo {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #aeaca6;
+  border-radius: 10px;
+  background: #f8f8f3;
+  color: #42382e;
+  font-weight: 600;
+  cursor: pointer;
+  display: grid;
+  grid-template-columns: 36px 1fr 18px;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+}
+
+.cuadroIcono {
+  width: 34px;
+  height: 34px;
+  border: 1px solid #d4d3c6;
+  border-radius: 8px;
+  background: #d4d3c6;
+  color: #595c64;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+
+.grillaPalabras .card h3 {
+  text-align: left;
+  font-size: 15px;
+}
+
+.footer {
+  position: fixed;
+  left: 50%;
+  bottom: 14px;
+  transform: translateX(-50%);
+  width: calc(100% - 32px);
+  max-width: 430px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 4px;
+  padding: 10px;
+  border: none;
+  border-radius: 26px;
+  background: #42382e;
+  box-shadow: 0 8px 22px rgba(66, 56, 46, 0.25);
+  z-index: 10;
+}
+
+.footer button {
+  border: none;
+  border-radius: 18px;
+  background: transparent;
+  color: #f8f8f3;
+  font-size: 10px;
+  cursor: pointer;
+  padding: 8px 4px;
+  transition: 0.2s;
+}
+
+.iconoFooter {
+  width: 22px;
+  height: 22px;
+  display: block;
+  margin: 0 auto 4px;
+}
+
+.footer span {
+  display: block;
+}
+
+.footer button.activo {
+  background: #a7b4c2;
+  color: #42382e;
+  font-weight: 700;
+}
+
+.footer button.activo strong {
+  color: #42382e;
+}
+
+@media (max-width: 360px) {
+  .app {
+    padding-inline: 12px;
+  }
+
+  .marca h1 {
+    font-size: 34px;
+  }
+
+  .grillaLibros,
+  .grillaPalabras {
+    grid-template-columns: 1fr;
+  }
+
+  .imagen {
+    min-height: 120px;
+  }
+
+  .textoChico {
+    display: block;
+  }
+
+  .bio {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+
+  .timeline::before {
+    display: none;
+  }
+}
+
